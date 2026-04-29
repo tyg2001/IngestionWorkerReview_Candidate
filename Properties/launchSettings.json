@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "IngestionWorkerReview": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
